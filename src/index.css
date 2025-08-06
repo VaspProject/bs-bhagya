@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.slick-prev::before,
+.slick-next::before {
+  color: #806b6b !important;
+}
+
+.red-skeleton:where([data-visible])::after{
+  background-color: #991b1b !important;
+}
+
+input .text-center{
+  text-align: center !important;
+}
